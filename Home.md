@@ -1,4 +1,4 @@
-Welcome to the livable wiki!
+Welcome to the Livable wiki!
 
 
 * [The product](https://github.com/terrascura/livable)
